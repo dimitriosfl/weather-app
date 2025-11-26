@@ -1,0 +1,12 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  background: rgb(93, 81, 223);
+}
